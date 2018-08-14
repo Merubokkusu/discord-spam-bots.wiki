@@ -2,7 +2,7 @@ There are two ways to add accounts.
 
 
 # Config.py
-![](https://a.safe.moe/xCq2C8A.png)
+![](https://files.catbox.moe/lrpapj.png)
 
 **Add a token like this.**
 
