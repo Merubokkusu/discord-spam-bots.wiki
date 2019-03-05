@@ -1,4 +1,4 @@
-There is two settings in config for creating accounts
+There are two settings in config for creating accounts
 ### `captchaAPI`
 The API key given to you by 2captcha
 #
