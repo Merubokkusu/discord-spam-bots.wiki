@@ -19,3 +19,5 @@ the format is the standard combo list. example
 Proxies load through proxies.txt in the root of the directory 
 #
 Tokens will be saved to a text called **"token_gen.txt"**
+#
+Run the verify bot to email verify the tokens.
