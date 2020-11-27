@@ -1,8 +1,8 @@
-Install python 3.6.4
+Install python 3.7.8
 
 **[How to install python](https://realpython.com/installing-python/)**
 
-**[[DOWNLOAD LINK]](https://www.python.org/downloads/release/python-364/)**
+**[[DOWNLOAD LINK]](https://www.python.org/downloads/release/python-378/)**
 
 ***
 
